@@ -1,0 +1,26 @@
+{
+  "families": 40,
+  "depths": [
+    3,
+    4
+  ],
+  "supplement": {
+    "allocation_seed": 20261237,
+    "assignment_seed": 20261238,
+    "families": [
+      [["OR", "XOR", "XOR"], 1],
+      [["OR", "XOR", "OR"], 3],
+      [["OR", "AND", "OR", "AND"], 2],
+      [["XOR", "OR", "XOR", "AND"], 3],
+      [["OR", "AND", "OR", "XOR"], 3],
+      [["OR", "OR", "AND", "OR"], 3],
+      [["AND", "XOR", "AND", "XOR"], 2]
+    ],
+    "assignments_sha256": "5938b8d047ae70a0c0c31f23b684e5f72b03cbd3d4e74932d4ccad985bb2c47a"
+  },
+  "thresholds": {
+    "accuracy": 0.75,
+    "flip_rate": 0.05,
+    "nonzero_share": 0.2
+  }
+}
