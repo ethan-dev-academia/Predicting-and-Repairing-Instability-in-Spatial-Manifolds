@@ -25,38 +25,44 @@ Use the first GPU below. On a larger GPU, set `PRISM_GPU_GIB` higher while leavi
 export CUDA_VISIBLE_DEVICES=0
 export PRISM_GPU_GIB=20
 export PRISM_RUN_DIR="$PWD/runs/brev-pilot"
-mkdir -p "$PRISM_RUN_DIR"
+export HF_HOME="$PWD/runs/huggingface"
+mkdir -p "$PRISM_RUN_DIR" "$HF_HOME"
 python -m pip freeze > "$PRISM_RUN_DIR/environment.txt"
-df -h "$PRISM_RUN_DIR"
+df -h "$PRISM_RUN_DIR" "$HF_HOME"
 ```
 
 ## Run one step at a time
 
-The default run reads the notebooks and verifies the split, exact template bank, assignments, and planned family count. It can run without CUDA.
+Run all three preflights before starting a model job. They check the split and templates, report which evidence is missing, and print the later validation roles. They need no GPU and load no weights. A message that a stage is held is expected on a fresh run directory.
 
 ```bash
-PRISM_RUN=preflight jupyter nbconvert --to notebook --execute PRISM_Stage_1.ipynb \
-  --ExecutePreprocessor.kernel_name=prism \
-  --output preflight.ipynb --output-dir "$PRISM_RUN_DIR"
+(
+  set -e
+  for notebook in PRISM_Stage_1 PRISM_Stage_2 PRISM_Stages_3_to_7_Setup; do
+    PRISM_RUN=preflight python -m nbconvert --to notebook --execute "$notebook.ipynb" \
+      --ExecutePreprocessor.kernel_name=prism \
+      --output "${notebook}_preflight.ipynb" --output-dir "$PRISM_RUN_DIR"
+  done
+)
 ```
 
 The small Stage 0 run replays the frozen primary reader screen, including the explicit-triple controls and comparison with the previous scratchpad. Eligible checkpoints are checked first on the original queries, then at both target depths with the exact ten-query pilot batch. This command uses the primary screen. The historical numeric retries are documented in the [Stage 0 notebook](../PRISM_Stage_0.ipynb) and [measurement protocol](../PRISM_Measurement_Protocol.md). If the primary screen fails, resolve the screen and record fresh passing evidence for both selected readers before promoting them.
 
 ```bash
-PRISM_RUN=stage0 jupyter nbconvert --to notebook --execute PRISM_Stage_1.ipynb \
+PRISM_RUN=stage0 python -m nbconvert --to notebook --execute PRISM_Stage_1.ipynb \
   --ExecutePreprocessor.kernel_name=prism \
   --ExecutePreprocessor.timeout=-1 --output stage0-executed.ipynb \
   --output-dir "$PRISM_RUN_DIR"
 ```
 
-Read `stage0.json` and the executed notebook. The JSON records the two-model decision, raw ordinary and scratchpad responses, the revisions and digit IDs, runtime, and maximum trajectory logit deviations. The notebook and `stage0-console.log` capture the raw explicit-triple controls. The console file is saved as the primary screen runs, so it is available if execution stops early. Use a new run directory for a new Stage 0 attempt.
+Read `stage0.json` and the executed notebook. The notebook command can finish successfully while the measurement reports `"status": "fail"`. Use the JSON status for the handoff. The JSON records the two-model decision, raw ordinary and scratchpad responses, the revisions and digit IDs, runtime, and maximum trajectory logit deviations. The notebook and `stage0-console.log` capture the raw explicit-triple controls. The console file is saved as the primary screen runs, so it is available if execution stops early. Use a new run directory for a new Stage 0 attempt.
 
 The [pilot plan](stage1.json) freezes **40 families** at depths 3 and 4 (10 at depth 3 and 30 at depth 4). It retains the 33 eligible families from the Stage 0 manifest and adds seven previously unused families. The pilot drops the seven shallow families. Preflight checks the supplement against every partition and verifies all 320 labels with the independent solver. The Stage 0 manifest and confirmation assignments are unchanged. Stage 1 saves `pilot-split.json` with the exact assignments and the effective split hash.
 
 Once the saved Stage 0 result passes, start Stage 1. Each model command checks that its source files are committed. The notebook also checks available disk space before recording a model's logit bank.
 
 ```bash
-PRISM_RUN=stage1 jupyter nbconvert --to notebook --execute PRISM_Stage_1.ipynb \
+PRISM_RUN=stage1 python -m nbconvert --to notebook --execute PRISM_Stage_1.ipynb \
   --ExecutePreprocessor.kernel_name=prism \
   --ExecutePreprocessor.timeout=-1 --output stage1-executed.ipynb \
   --output-dir "$PRISM_RUN_DIR"
@@ -69,7 +75,7 @@ Use the same command to resume an interrupted pilot with the same source commit,
 Keep the same run directory. Stage 2 checks the Stage 0 and Stage 1 evidence before loading a model. It uses the original Stage 1 answers and collects one alternate set of readout and downstream answers. Budget disk for another bank of final logits with seven queries per prefix.
 
 ```bash
-PRISM_RUN=stage2 jupyter nbconvert --to notebook --execute PRISM_Stage_2.ipynb \
+PRISM_RUN=stage2 python -m nbconvert --to notebook --execute PRISM_Stage_2.ipynb \
   --ExecutePreprocessor.kernel_name=prism \
   --ExecutePreprocessor.timeout=-1 --output stage2-executed.ipynb \
   --output-dir "$PRISM_RUN_DIR"
@@ -82,7 +88,7 @@ PRISM_RUN=stage2 jupyter nbconvert --to notebook --execute PRISM_Stage_2.ipynb \
 The [later stages notebook](../PRISM_Stages_3_to_7_Setup.ipynb) prints the split roles in its default mode. The Stage 3 mode requires passing Stage 2 evidence, searches every fourth layer on 15 Validation 1 families, and saves one site per model before testing it on 15 fresh Validation 2 families. It saves reasoning traces and both raw answer logits at each final decision. The layer search is a separate GPU job and is substantially larger than a cache smoke test.
 
 ```bash
-PRISM_RUN=stage3 jupyter nbconvert --to notebook --execute PRISM_Stages_3_to_7_Setup.ipynb \
+PRISM_RUN=stage3 python -m nbconvert --to notebook --execute PRISM_Stages_3_to_7_Setup.ipynb \
   --ExecutePreprocessor.kernel_name=prism \
   --ExecutePreprocessor.timeout=-1 --output stage3-executed.ipynb \
   --output-dir "$PRISM_RUN_DIR"

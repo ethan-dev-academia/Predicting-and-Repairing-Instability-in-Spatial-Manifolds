@@ -1,5 +1,11 @@
 # Brev readiness audit
 
+## Code and run-guide check
+
+The three preflights passed in fresh Jupyter kernels without importing PyTorch. All seven Bash blocks in the run guide passed syntax checks. The guide now puts the model cache and run outputs on the checked volume, uses the active Python environment for notebook execution, and identifies the saved result that controls each handoff.
+
+The later-stage preflight verifies the split and confirmation hashes. Stage 3 rejects a Stage 2 result with an undefined agreement bound or F1 advantage. No model jobs were started for this check.
+
 ## What passed locally
 
 - The notebooks load in a fresh Python process. Their default modes load no weights. Stage 1 checks its split before loading weights, Stage 2 requires completed Stage 1 evidence, and Stage 3 requires Stage 2 to pass with both wordings on both readers.
