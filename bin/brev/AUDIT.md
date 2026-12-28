@@ -1,5 +1,9 @@
 # Brev readiness audit
 
+## Saved evidence integrity
+
+A fresh clone confirmed the published setup. The run notebooks now bind each program block to its model and run, verify the Stage 0 console checksum, and reconstruct the Stage 1 and 2 scores from the stored blocks before allowing the next stage. Stage 3 can be audited from the stored answer logits and program records. Use the CPU-only audit commands in the [run guide](README.md). No production runs were started in this audit.
+
 ## Code and run-guide check
 
 The three preflights passed in fresh Jupyter kernels without importing PyTorch. All seven Bash blocks in the run guide passed syntax checks. The guide now puts the model cache and run outputs on the checked volume, uses the active Python environment for notebook execution, and identifies the saved result that controls each handoff.

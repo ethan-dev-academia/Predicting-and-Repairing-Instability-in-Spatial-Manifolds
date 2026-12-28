@@ -96,6 +96,24 @@ PRISM_RUN=stage3 python -m nbconvert --to notebook --execute PRISM_Stages_3_to_7
 
 This setup tests the delimiter. A later search at another position needs a predefined token correspondence and a replay check for that position. Read `stage3-summary.json` for the fresh gate and its family-bootstrap intervals. A failed or unevaluable gate holds the alignment stage.
 
+## Verify saved runs without inference
+
+Use the same checked-out commit, Python environment, and run directory. The audit reads stored artifacts, so it can also run on a machine with no GPU. The first command verifies the latest completed result through Stage 2. The second verifies a completed Stage 3 result and its upstream evidence.
+
+```bash
+PRISM_RUN=audit python -m nbconvert --to notebook --execute PRISM_Stage_2.ipynb \
+  --ExecutePreprocessor.kernel_name=prism \
+  --ExecutePreprocessor.timeout=-1 --output verify-stages-0-to-2.ipynb \
+  --output-dir "$PRISM_RUN_DIR"
+
+PRISM_RUN=audit python -m nbconvert --to notebook --execute PRISM_Stages_3_to_7_Setup.ipynb \
+  --ExecutePreprocessor.kernel_name=prism \
+  --ExecutePreprocessor.timeout=-1 --output verify-stage3.ipynb \
+  --output-dir "$PRISM_RUN_DIR"
+```
+
+Audit mode checks the Stage 0 console hash, checksums the saved logit files, and recomputes the Stage 1 and 2 results from the program blocks. Stage 3 also checks the saved binary decisions against their answer logits and reconstructs the layer choice and fresh gate. A verified result can still report a scientific fail. Artifacts from earlier notebook revisions need their original checkout because the hashes bind each run to its source.
+
 ## Stages 4–7 · What is prepared
 
 | Stage | Setup in the notebook | Still needed before a run |
