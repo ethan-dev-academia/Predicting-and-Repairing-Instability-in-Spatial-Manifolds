@@ -2,7 +2,7 @@
 
 See the [readiness audit](AUDIT.md) for the checks already run and the gates still open.
 
-Start a single-GPU Brev instance and clone the repository with its Git history. Use Python 3.11 and a CUDA 12.8-compatible driver. A 24 GiB GPU with a 20 GiB model budget is a starting point. Allow about **250 GiB of free disk** on the volume used for runs and weights. The raw final logits through Stage 2 can use about 131 GiB for Qwen plus Granite before adding traces, checkpoints, or Stage 3 files. Models load one at a time. [NVIDIA Brev documentation](https://docs.nvidia.com/brev/getting-started/overview)
+Start a single-GPU Brev instance and clone the repository with its Git history. Use Python 3.11 and a CUDA 12.8-compatible driver. Use a GPU that can fit the pinned 7B checkpoint in float32 with room for KV caches and trajectory checks. A 48 GiB GPU with a 34 GiB placement budget is a starting estimate. Disk use depends on which readers qualify. Allow space for the checkpoints and each eligible reader's two full-vocabulary logit banks. Models load one at a time. [NVIDIA Brev documentation](https://docs.nvidia.com/brev/getting-started/overview)
 
 ## Set up the environment
 
@@ -23,7 +23,7 @@ Use the first GPU below. On a larger GPU, set `PRISM_GPU_GIB` higher while leavi
 
 ```bash
 export CUDA_VISIBLE_DEVICES=0
-export PRISM_GPU_GIB=20
+export PRISM_GPU_GIB=34
 export PRISM_RUN_DIR="$PWD/runs/brev-pilot"
 export HF_HOME="$PWD/runs/huggingface"
 mkdir -p "$PRISM_RUN_DIR" "$HF_HOME"
@@ -46,7 +46,7 @@ Run all three preflights before starting a model job. They check the split and t
 )
 ```
 
-The small Stage 0 run replays the frozen primary reader screen, including the explicit-triple controls and comparison with the previous scratchpad. Eligible checkpoints are checked first on the original queries, then at both target depths with the exact ten-query pilot batch. This command uses the primary screen. The historical numeric retries are documented in the [Stage 0 notebook](../PRISM_Stage_0.ipynb) and [measurement protocol](../PRISM_Measurement_Protocol.md). If the primary screen fails, resolve the screen and record fresh passing evidence for both selected readers before promoting them.
+The active Stage 0 run compares short, long, and numeric calculations on fresh exploratory programs and freezes one variant per checkpoint before evaluating a family-disjoint qualification bank. See the [measurement protocol](../PRISM_Measurement_Protocol.md) for the behavioral and checkpoint-specific trajectory gates.
 
 ```bash
 PRISM_RUN=stage0 python -m nbconvert --to notebook --execute PRISM_Stage_1.ipynb \
@@ -55,7 +55,7 @@ PRISM_RUN=stage0 python -m nbconvert --to notebook --execute PRISM_Stage_1.ipynb
   --output-dir "$PRISM_RUN_DIR"
 ```
 
-Read `stage0.json` and the executed notebook. The notebook command can finish successfully while the measurement reports `"status": "fail"`. Use the JSON status for the handoff. The JSON records the two-model decision, raw ordinary and scratchpad responses, the revisions and digit IDs, runtime, and maximum trajectory logit deviations. The notebook and `stage0-console.log` capture the raw explicit-triple controls. The console file is saved as the primary screen runs, so it is available if execution stops early. Use a new run directory for a new Stage 0 attempt.
+Read `reader-selection.json` for exploratory rows and the frozen variants. Read `stage0.json` for the held-out raw rows, scores, trajectory evidence, and per-reader decision. A run with zero qualified readers records `"status": "fail"`. One qualified reader is sufficient for the pilot. Use a new run directory for a new qualification attempt.
 
 The [pilot plan](stage1.json) freezes **40 families** at depths 3 and 4 (10 at depth 3 and 30 at depth 4). It retains the 33 eligible families from the Stage 0 manifest and adds seven previously unused families. The pilot drops the seven shallow families. Preflight checks the supplement against every partition and verifies all 320 labels with the independent solver. The Stage 0 manifest and confirmation assignments are unchanged. Stage 1 saves `pilot-split.json` with the exact assignments and the effective split hash.
 
@@ -81,11 +81,11 @@ PRISM_RUN=stage2 python -m nbconvert --to notebook --execute PRISM_Stage_2.ipynb
   --output-dir "$PRISM_RUN_DIR"
 ```
 
-`stage2-summary.json` reports each wording and model. Shuffled agreement is the exact average with readout triples reassigned within a program. Shuffled flip F1 uses the expected confusion counts under a within-program permutation of the renderings. Flip scores use all distinct template pairs. The 95% interval resamples families 10,000 times. Both wordings must have a positive lower agreement bound and an F1 advantage of at least 0.10 for each model. Explicit-triple results are reported separately. Use the same invocation to resume.
+`stage2-summary.json` reports all four readout and consumer wording combinations, pooled and per-operation agreement and flip F1, and the explicit-triple controls for each eligible model. Shuffling is within an assignment and flip scores use all distinct template pairs. The 95% interval resamples families 10,000 times. The per-model gate includes both explicit-triple wordings, the alternate reader's behavioral quality, and all four agreement and flip tests.
 
 ## Stage 3 · Full-site gate
 
-The [later stages notebook](../PRISM_Stages_3_to_7_Setup.ipynb) prints the split roles in its default mode. The Stage 3 mode requires passing Stage 2 evidence, searches every fourth layer on 15 Validation 1 families, and saves one site per model before testing it on 15 fresh Validation 2 families. It saves reasoning traces and both raw answer logits at each final decision. The layer search is a separate GPU job and is substantially larger than a cache smoke test.
+The [later stages notebook](../PRISM_Stages_3_to_7_Setup.ipynb) prints the split roles in its default mode. The Stage 3 mode requires passing Stage 2 evidence, searches every fourth layer on 15 Validation 1 families, and saves one site per model before testing it on 15 fresh Validation 2 families. The saved role manifest lists the historical family exclusions and the new supplemental family. It saves reasoning traces and both raw answer logits at each final decision. The layer search is a separate GPU job and is substantially larger than a cache smoke test.
 
 ```bash
 PRISM_RUN=stage3 python -m nbconvert --to notebook --execute PRISM_Stages_3_to_7_Setup.ipynb \
@@ -112,7 +112,7 @@ PRISM_RUN=audit python -m nbconvert --to notebook --execute PRISM_Stages_3_to_7_
   --output-dir "$PRISM_RUN_DIR"
 ```
 
-Audit mode checks the Stage 0 console hash, checksums the saved logit files, and recomputes the Stage 1 and 2 results from the program blocks. Stage 3 also checks the saved binary decisions against their answer logits and reconstructs the layer choice and fresh gate. A verified result can still report a scientific fail. Artifacts from earlier notebook revisions need their original checkout because the hashes bind each run to its source.
+Audit mode checks the Stage 0 console hash and rebuilds the qualification from raw rows, checksums the saved logit files, and recomputes the Stage 1 and 2 results from the program blocks. Stage 3 also checks the saved binary decisions against their answer logits and reconstructs the layer choice and fresh gate. A verified result can still report a scientific fail. Artifacts from earlier notebook revisions need their original checkout because the hashes bind each run to its source.
 
 ## Stages 4–7 · What is prepared
 
