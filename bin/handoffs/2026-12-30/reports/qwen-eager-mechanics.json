@@ -1,0 +1,189 @@
+{
+  "design": {
+    "reader_source": {
+      "reader_sha256": "219d8b2fea1d1f864275e823bd9a9e53387e28a08f6053378003d1c2299c9abb",
+      "split_sha256": "44bee14077825c3cea46916932796e19f190363233d3310f6bf8776929364fb3",
+      "confirmation_sha256": "fcc5f69ea226eeb74e8017a65cc85c720d73b50e90d4c15cf26458163499056a",
+      "template_sha256": "aa93a64cd8dd84d899d0e904c987e64300cbdfea1ec7e964ab5a40e4abb3044a",
+      "query_sha256": "eb4248ec9d7a84add38c2df2c33582bd19c17647357e65f9c3f5e545d49ddc77",
+      "config_sha256": "bed8b9c578b8c3c2ab544df7968c8d5ad1a9aa56f4517da2dffd6f59e4704020",
+      "pilot_notebook_sha256": "60a9cdf7b6665a70b890e930e7ff2bcc9b0dcf2c6432cd5c8f6ee0485cf6b64d"
+    },
+    "baseline_report_sha256": "88cea17c7753e8542f2938e41ab1eae34b1a1019bb757b792215188a807af162",
+    "notebook_sha256": "67fd08764df37682771756a2422aa8a49fa10d02b5e09c3edefcef0ed6d028a6",
+    "bank_sha256": "69b3ac97f39e797e0922cd7b38e5f3c868cb8a2cc00b2f2be7538de08a287d8e",
+    "parser_sha256": "8544a2a4db5e0cc8172871813ef4e4ab083f502a0a6ff8f126893656f153a169",
+    "runtime": {
+      "python": "3.11.18",
+      "torch": "2.9.1+cu128",
+      "transformers": "4.51.3",
+      "accelerate": "1.16.0",
+      "hub": "0.36.2",
+      "tokenizers": "0.21.4",
+      "sentencepiece": "0.2.3",
+      "safetensors": "0.8.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA L40",
+      "gpu_capability": [
+        8,
+        9
+      ],
+      "gpu_gib": 44,
+      "seed": 20261225,
+      "attention": "eager",
+      "float32_atol": 0.002,
+      "float16_atol": 0.15,
+      "rtol": 0.0001
+    },
+    "variant": "qwen-7b-numeric",
+    "budget": 512
+  },
+  "depths": {
+    "3": {
+      "layer": 14,
+      "queries": [
+        "v1",
+        "XOR"
+      ],
+      "checks": {
+        "production_batch": {
+          "pass": true
+        },
+        "fork_full.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0003161430358886719,
+          "max_tolerance_ratio": 0.15239442884922028
+        },
+        "fork_full.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0003718137741088867,
+          "max_tolerance_ratio": 0.18209373950958252
+        },
+        "zero.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "zero.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "self.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "self.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "order.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "order.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "nonzero_full.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0005240440368652344,
+          "max_tolerance_ratio": 0.22264228761196136
+        },
+        "nonzero_full.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0005694329738616943,
+          "max_tolerance_ratio": 0.2806791365146637
+        }
+      },
+      "pass": true
+    },
+    "4": {
+      "layer": 14,
+      "queries": [
+        "v1",
+        "XOR"
+      ],
+      "checks": {
+        "production_batch": {
+          "pass": true
+        },
+        "fork_full.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.00030517578125,
+          "max_tolerance_ratio": 0.12605030834674835
+        },
+        "fork_full.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0004425048828125,
+          "max_tolerance_ratio": 0.14627805352210999
+        },
+        "zero.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "zero.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "self.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "self.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "order.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "order.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0,
+          "max_tolerance_ratio": 0.0
+        },
+        "nonzero_full.v1": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.00038433074951171875,
+          "max_tolerance_ratio": 0.14025959372520447
+        },
+        "nonzero_full.XOR": {
+          "pass": true,
+          "greedy_tokens_match": true,
+          "max_abs_logit_error": 0.0005359649658203125,
+          "max_tolerance_ratio": 0.23554186522960663
+        }
+      },
+      "pass": true
+    }
+  }
+}

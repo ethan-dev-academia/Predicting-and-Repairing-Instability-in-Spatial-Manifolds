@@ -1,0 +1,2663 @@
+{
+  "parser_sha256": "8544a2a4db5e0cc8172871813ef4e4ab083f502a0a6ff8f126893656f153a169",
+  "interface_report_sha256": "88cea17c7753e8542f2938e41ab1eae34b1a1019bb757b792215188a807af162",
+  "selection": {
+    "phi-long": {
+      "budget": 512,
+      "strict": {
+        "graph": {
+          "accuracy": 0.8504464285714286,
+          "balanced_accuracy": 0.8504464285714286,
+          "cap_rate": 0.0,
+          "answer_parse_failures": {
+            "ok": 1756,
+            "malformed": 32,
+            "ambiguous": 4
+          },
+          "extraction_failure_rate": 0.020089285714285716,
+          "accuracy_on_extracted": 0.8678815489749431
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 0.99609375,
+            "balanced_accuracy": 0.99609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 255,
+              "ambiguous": 1
+            },
+            "extraction_failure_rate": 0.00390625,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.9609375,
+            "balanced_accuracy": 0.9609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.9609375
+          },
+          "v3": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "AND": {
+            "accuracy": 0.921875,
+            "balanced_accuracy": 0.9553571428571428,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.921875
+          },
+          "OR": {
+            "accuracy": 0.99609375,
+            "balanced_accuracy": 0.9977678571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 255,
+              "ambiguous": 1
+            },
+            "extraction_failure_rate": 0.00390625,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.58984375,
+            "balanced_accuracy": 0.58984375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 244,
+              "malformed": 12
+            },
+            "extraction_failure_rate": 0.046875,
+            "accuracy_on_extracted": 0.6188524590163934
+          },
+          "XOR": {
+            "accuracy": 0.48828125,
+            "balanced_accuracy": 0.48828125,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 234,
+              "malformed": 20,
+              "ambiguous": 2
+            },
+            "extraction_failure_rate": 0.0859375,
+            "accuracy_on_extracted": 0.5341880341880342
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.96875,
+            "balanced_accuracy": 0.9821428571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.96875
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.6875,
+            "balanced_accuracy": 0.6875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.6875
+          },
+          "XOR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.859375,
+            "balanced_accuracy": 0.859375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 436,
+              "malformed": 12
+            },
+            "extraction_failure_rate": 0.026785714285714284,
+            "accuracy_on_extracted": 0.8830275229357798
+          },
+          "8": {
+            "accuracy": 0.8392857142857143,
+            "balanced_accuracy": 0.8392857142857142,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 428,
+              "malformed": 16,
+              "ambiguous": 4
+            },
+            "extraction_failure_rate": 0.044642857142857144,
+            "accuracy_on_extracted": 0.8785046728971962
+          },
+          "17": {
+            "accuracy": 0.8526785714285714,
+            "balanced_accuracy": 0.8526785714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 445,
+              "malformed": 3
+            },
+            "extraction_failure_rate": 0.006696428571428571,
+            "accuracy_on_extracted": 0.8584269662921349
+          },
+          "25": {
+            "accuracy": 0.8504464285714286,
+            "balanced_accuracy": 0.8504464285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 447,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.002232142857142857,
+            "accuracy_on_extracted": 0.8523489932885906
+          }
+        },
+        "exact_triple_accuracy": 0.95703125,
+        "shared_macro_accuracy": 0.9756944444444445,
+        "behavioral_failures": [
+          "graph.majority.balanced_accuracy",
+          "graph.XOR.balanced_accuracy",
+          "graph.XOR.extraction_failure_rate",
+          "explicit.majority.balanced_accuracy"
+        ],
+        "parse_success_varies_by_template": 0.05580357142857143,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 958,
+            "answer_and_values_observed": 954,
+            "value_extraction_status": {
+              "ok": 958,
+              "malformed": 815,
+              "ambiguous": 19
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.07337526205450734,
+            "composition_error_given_correct_values_and_answer": 0.07337526205450734
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 115,
+            "answer_and_values_observed": 115,
+            "value_extraction_status": {
+              "ok": 115,
+              "malformed": 10,
+              "ambiguous": 2,
+              "missing": 1
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.08695652173913043,
+            "composition_error_given_correct_values_and_answer": 0.08695652173913043
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 500,
+            "answer_and_values_observed": 496,
+            "value_extraction_status": {
+              "ok": 500,
+              "malformed": 505,
+              "ambiguous": 19
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.12701612903225806,
+            "composition_error_given_correct_values_and_answer": 0.12701612903225806
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 153,
+              "answer_and_values_observed": 153,
+              "value_extraction_status": {
+                "ok": 153,
+                "malformed": 103
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 153,
+              "answer_and_values_observed": 153,
+              "value_extraction_status": {
+                "ok": 153,
+                "malformed": 103
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0457516339869281,
+              "composition_error_given_correct_values_and_answer": 0.0457516339869281
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 152,
+              "answer_and_values_observed": 152,
+              "value_extraction_status": {
+                "ok": 152,
+                "malformed": 104
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 255,
+              "answer_and_values_observed": 255,
+              "value_extraction_status": {
+                "ok": 255,
+                "malformed": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0784313725490196,
+              "composition_error_given_correct_values_and_answer": 0.0784313725490196
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 117,
+              "answer_and_values_observed": 117,
+              "value_extraction_status": {
+                "ok": 117,
+                "malformed": 139
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 94,
+              "answer_and_values_observed": 91,
+              "value_extraction_status": {
+                "ok": 94,
+                "malformed": 145,
+                "ambiguous": 17
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.3516483516483517,
+              "composition_error_given_correct_values_and_answer": 0.3516483516483517
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 34,
+              "answer_and_values_observed": 33,
+              "value_extraction_status": {
+                "malformed": 220,
+                "ok": 34,
+                "ambiguous": 2
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.3333333333333333,
+              "composition_error_given_correct_values_and_answer": 0.3333333333333333
+            }
+          }
+        }
+      },
+      "selected_parser": {
+        "graph": {
+          "accuracy": 0.8521205357142857,
+          "balanced_accuracy": 0.8521205357142857,
+          "cap_rate": 0.0,
+          "answer_parse_failures": {
+            "ok": 1760,
+            "malformed": 21,
+            "missing": 11
+          },
+          "extraction_failure_rate": 0.017857142857142856,
+          "accuracy_on_extracted": 0.8676136363636363
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.9609375,
+            "balanced_accuracy": 0.9609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.9609375
+          },
+          "v3": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "AND": {
+            "accuracy": 0.921875,
+            "balanced_accuracy": 0.9553571428571428,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.921875
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.58984375,
+            "balanced_accuracy": 0.58984375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 244,
+              "malformed": 12
+            },
+            "extraction_failure_rate": 0.046875,
+            "accuracy_on_extracted": 0.6188524590163934
+          },
+          "XOR": {
+            "accuracy": 0.4921875,
+            "balanced_accuracy": 0.4921875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 236,
+              "malformed": 9,
+              "missing": 11
+            },
+            "extraction_failure_rate": 0.078125,
+            "accuracy_on_extracted": 0.5338983050847458
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.96875,
+            "balanced_accuracy": 0.9821428571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.96875
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.6875,
+            "balanced_accuracy": 0.6875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.6875
+          },
+          "XOR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.859375,
+            "balanced_accuracy": 0.859375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 436,
+              "malformed": 12
+            },
+            "extraction_failure_rate": 0.026785714285714284,
+            "accuracy_on_extracted": 0.8830275229357798
+          },
+          "8": {
+            "accuracy": 0.8459821428571429,
+            "balanced_accuracy": 0.8459821428571428,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 432,
+              "malformed": 5,
+              "missing": 11
+            },
+            "extraction_failure_rate": 0.03571428571428571,
+            "accuracy_on_extracted": 0.8773148148148148
+          },
+          "17": {
+            "accuracy": 0.8526785714285714,
+            "balanced_accuracy": 0.8526785714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 445,
+              "malformed": 3
+            },
+            "extraction_failure_rate": 0.006696428571428571,
+            "accuracy_on_extracted": 0.8584269662921349
+          },
+          "25": {
+            "accuracy": 0.8504464285714286,
+            "balanced_accuracy": 0.8504464285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 447,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.002232142857142857,
+            "accuracy_on_extracted": 0.8523489932885906
+          }
+        },
+        "exact_triple_accuracy": 0.9609375,
+        "shared_macro_accuracy": 0.9809027777777778,
+        "behavioral_failures": [
+          "graph.majority.balanced_accuracy",
+          "graph.XOR.balanced_accuracy",
+          "graph.XOR.extraction_failure_rate",
+          "explicit.majority.balanced_accuracy"
+        ],
+        "parse_success_varies_by_template": 0.046875,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 1748,
+            "answer_and_values_observed": 1727,
+            "value_extraction_status": {
+              "ok": 1748,
+              "missing": 44
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.12796757382744645,
+            "composition_error_given_correct_values_and_answer": 0.12796757382744645
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 117,
+            "answer_and_values_observed": 117,
+            "value_extraction_status": {
+              "ok": 117,
+              "missing": 8,
+              "malformed": 3
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.08547008547008547,
+            "composition_error_given_correct_values_and_answer": 0.08547008547008547
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 980,
+            "answer_and_values_observed": 959,
+            "value_extraction_status": {
+              "ok": 980,
+              "missing": 44
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.22002085505735142,
+            "composition_error_given_correct_values_and_answer": 0.22002085505735142
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 256,
+              "answer_and_values_observed": 256,
+              "value_extraction_status": {
+                "ok": 256
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 256,
+              "answer_and_values_observed": 256,
+              "value_extraction_status": {
+                "ok": 256
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0390625,
+              "composition_error_given_correct_values_and_answer": 0.0390625
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 256,
+              "answer_and_values_observed": 256,
+              "value_extraction_status": {
+                "ok": 256
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 256,
+              "answer_and_values_observed": 256,
+              "value_extraction_status": {
+                "ok": 256
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.078125,
+              "composition_error_given_correct_values_and_answer": 0.078125
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 254,
+              "answer_and_values_observed": 254,
+              "value_extraction_status": {
+                "ok": 254,
+                "missing": 2
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 240,
+              "answer_and_values_observed": 228,
+              "value_extraction_status": {
+                "ok": 240,
+                "missing": 16
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.38596491228070173,
+              "composition_error_given_correct_values_and_answer": 0.38596491228070173
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 230,
+              "answer_and_values_observed": 221,
+              "value_extraction_status": {
+                "ok": 230,
+                "missing": 26
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.4660633484162896,
+              "composition_error_given_correct_values_and_answer": 0.4660633484162896
+            }
+          }
+        }
+      }
+    },
+    "qwen-7b-numeric": {
+      "budget": 512,
+      "strict": {
+        "graph": {
+          "accuracy": 0.3286830357142857,
+          "balanced_accuracy": 0.3286830357142857,
+          "cap_rate": 0.0078125,
+          "answer_parse_failures": {
+            "ambiguous": 870,
+            "malformed": 220,
+            "ok": 600,
+            "missing": 102
+          },
+          "extraction_failure_rate": 0.6651785714285714,
+          "accuracy_on_extracted": 0.9816666666666667
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 0.16796875,
+            "balanced_accuracy": 0.16796875,
+            "cap_rate": 0.0078125,
+            "answer_parse_failures": {
+              "ambiguous": 207,
+              "ok": 43,
+              "malformed": 4,
+              "missing": 2
+            },
+            "extraction_failure_rate": 0.83203125,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.36328125,
+            "balanced_accuracy": 0.36328125,
+            "cap_rate": 0.0078125,
+            "answer_parse_failures": {
+              "ambiguous": 138,
+              "missing": 16,
+              "ok": 93,
+              "malformed": 9
+            },
+            "extraction_failure_rate": 0.63671875,
+            "accuracy_on_extracted": 1.0
+          },
+          "v3": {
+            "accuracy": 0.18359375,
+            "balanced_accuracy": 0.18359375,
+            "cap_rate": 0.01171875,
+            "answer_parse_failures": {
+              "ambiguous": 183,
+              "missing": 21,
+              "malformed": 5,
+              "ok": 47
+            },
+            "extraction_failure_rate": 0.81640625,
+            "accuracy_on_extracted": 1.0
+          },
+          "AND": {
+            "accuracy": 0.671875,
+            "balanced_accuracy": 0.7321428571428572,
+            "cap_rate": 0.01171875,
+            "answer_parse_failures": {
+              "ambiguous": 69,
+              "ok": 172,
+              "missing": 11,
+              "malformed": 4
+            },
+            "extraction_failure_rate": 0.328125,
+            "accuracy_on_extracted": 1.0
+          },
+          "OR": {
+            "accuracy": 0.31640625,
+            "balanced_accuracy": 0.34151785714285715,
+            "cap_rate": 0.01171875,
+            "answer_parse_failures": {
+              "malformed": 50,
+              "ambiguous": 113,
+              "missing": 12,
+              "ok": 81
+            },
+            "extraction_failure_rate": 0.68359375,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.2734375,
+            "balanced_accuracy": 0.2734375,
+            "cap_rate": 0.00390625,
+            "answer_parse_failures": {
+              "ambiguous": 119,
+              "malformed": 50,
+              "missing": 7,
+              "ok": 80
+            },
+            "extraction_failure_rate": 0.6875,
+            "accuracy_on_extracted": 0.875
+          },
+          "XOR": {
+            "accuracy": 0.32421875,
+            "balanced_accuracy": 0.32421875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "malformed": 98,
+              "missing": 33,
+              "ok": 84,
+              "ambiguous": 41
+            },
+            "extraction_failure_rate": 0.671875,
+            "accuracy_on_extracted": 0.9880952380952381
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9642857142857143,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 30,
+              "malformed": 2
+            },
+            "extraction_failure_rate": 0.0625,
+            "accuracy_on_extracted": 1.0
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 30,
+              "ambiguous": 2
+            },
+            "extraction_failure_rate": 0.0625,
+            "accuracy_on_extracted": 1.0
+          },
+          "XOR": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 31,
+              "ambiguous": 1
+            },
+            "extraction_failure_rate": 0.03125,
+            "accuracy_on_extracted": 0.967741935483871
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.22544642857142858,
+            "balanced_accuracy": 0.22544642857142858,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 247,
+              "malformed": 85,
+              "ok": 103,
+              "missing": 13
+            },
+            "extraction_failure_rate": 0.7700892857142857,
+            "accuracy_on_extracted": 0.9805825242718447
+          },
+          "8": {
+            "accuracy": 0.3549107142857143,
+            "balanced_accuracy": 0.3549107142857143,
+            "cap_rate": 0.03125,
+            "answer_parse_failures": {
+              "ambiguous": 233,
+              "ok": 163,
+              "malformed": 45,
+              "missing": 7
+            },
+            "extraction_failure_rate": 0.6361607142857143,
+            "accuracy_on_extracted": 0.9754601226993865
+          },
+          "17": {
+            "accuracy": 0.30580357142857145,
+            "balanced_accuracy": 0.3058035714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 237,
+              "malformed": 44,
+              "missing": 26,
+              "ok": 141
+            },
+            "extraction_failure_rate": 0.6852678571428571,
+            "accuracy_on_extracted": 0.9716312056737588
+          },
+          "25": {
+            "accuracy": 0.42857142857142855,
+            "balanced_accuracy": 0.4285714285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 153,
+              "missing": 56,
+              "ok": 193,
+              "malformed": 46
+            },
+            "extraction_failure_rate": 0.5691964285714286,
+            "accuracy_on_extracted": 0.9948186528497409
+          }
+        },
+        "exact_triple_accuracy": 0.05859375,
+        "shared_macro_accuracy": 0.21354166666666666,
+        "behavioral_failures": [
+          "graph.accuracy",
+          "graph.extraction_failure_rate",
+          "graph.v1.accuracy",
+          "graph.v1.extraction_failure_rate",
+          "graph.v2.accuracy",
+          "graph.v2.extraction_failure_rate",
+          "graph.v3.accuracy",
+          "graph.v3.extraction_failure_rate",
+          "graph.AND.balanced_accuracy",
+          "graph.AND.extraction_failure_rate",
+          "graph.OR.balanced_accuracy",
+          "graph.OR.extraction_failure_rate",
+          "graph.majority.balanced_accuracy",
+          "graph.majority.extraction_failure_rate",
+          "graph.XOR.balanced_accuracy",
+          "graph.XOR.extraction_failure_rate",
+          "explicit.AND.extraction_failure_rate",
+          "explicit.majority.extraction_failure_rate",
+          "graph.exact_triple_accuracy",
+          "graph.shared_macro",
+          "template.0.extraction_failure_rate",
+          "template.8.extraction_failure_rate",
+          "template.17.extraction_failure_rate",
+          "template.25.extraction_failure_rate"
+        ],
+        "parse_success_varies_by_template": 0.6160714285714286,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 1319,
+            "answer_and_values_observed": 591,
+            "value_extraction_status": {
+              "ok": 1319,
+              "missing": 232,
+              "ambiguous": 135,
+              "malformed": 106
+            },
+            "computation_error_given_values": 0.002274450341167551,
+            "composition_error_given_values_and_answer": 0.018612521150592216,
+            "composition_error_given_correct_values_and_answer": 0.01697792869269949
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 109,
+            "answer_and_values_observed": 107,
+            "value_extraction_status": {
+              "ok": 109,
+              "malformed": 13,
+              "ambiguous": 6
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.009345794392523364,
+            "composition_error_given_correct_values_and_answer": 0.009345794392523364
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 696,
+            "answer_and_values_observed": 411,
+            "value_extraction_status": {
+              "ok": 696,
+              "missing": 187,
+              "malformed": 89,
+              "ambiguous": 52
+            },
+            "computation_error_given_values": 0.0028735632183908046,
+            "composition_error_given_values_and_answer": 0.0267639902676399,
+            "composition_error_given_correct_values_and_answer": 0.02444987775061125
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 197,
+              "answer_and_values_observed": 41,
+              "value_extraction_status": {
+                "ok": 197,
+                "ambiguous": 49,
+                "malformed": 7,
+                "missing": 3
+              },
+              "computation_error_given_values": 0.005076142131979695,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 204,
+              "answer_and_values_observed": 92,
+              "value_extraction_status": {
+                "ok": 204,
+                "missing": 18,
+                "ambiguous": 26,
+                "malformed": 8
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 222,
+              "answer_and_values_observed": 47,
+              "value_extraction_status": {
+                "ok": 222,
+                "missing": 24,
+                "ambiguous": 8,
+                "malformed": 2
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 227,
+              "answer_and_values_observed": 167,
+              "value_extraction_status": {
+                "ok": 227,
+                "missing": 11,
+                "malformed": 12,
+                "ambiguous": 6
+              },
+              "computation_error_given_values": 0.004405286343612335,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 171,
+              "answer_and_values_observed": 81,
+              "value_extraction_status": {
+                "missing": 31,
+                "ok": 171,
+                "ambiguous": 23,
+                "malformed": 31
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 177,
+              "answer_and_values_observed": 80,
+              "value_extraction_status": {
+                "ok": 177,
+                "missing": 22,
+                "ambiguous": 22,
+                "malformed": 35
+              },
+              "computation_error_given_values": 0.005649717514124294,
+              "composition_error_given_values_and_answer": 0.125,
+              "composition_error_given_correct_values_and_answer": 0.11392405063291139
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 121,
+              "answer_and_values_observed": 83,
+              "value_extraction_status": {
+                "missing": 123,
+                "ok": 121,
+                "ambiguous": 1,
+                "malformed": 11
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.012048192771084338,
+              "composition_error_given_correct_values_and_answer": 0.012048192771084338
+            }
+          }
+        }
+      },
+      "selected_parser": {
+        "graph": {
+          "accuracy": 0.96875,
+          "balanced_accuracy": 0.96875,
+          "cap_rate": 0.0078125,
+          "answer_parse_failures": {
+            "ok": 1768,
+            "ambiguous": 3,
+            "malformed": 1,
+            "missing": 20
+          },
+          "extraction_failure_rate": 0.013392857142857142,
+          "accuracy_on_extracted": 0.9819004524886877
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 0.98828125,
+            "balanced_accuracy": 0.98828125,
+            "cap_rate": 0.0078125,
+            "answer_parse_failures": {
+              "ok": 254,
+              "missing": 2
+            },
+            "extraction_failure_rate": 0.0078125,
+            "accuracy_on_extracted": 0.9960629921259843
+          },
+          "v2": {
+            "accuracy": 0.984375,
+            "balanced_accuracy": 0.984375,
+            "cap_rate": 0.0078125,
+            "answer_parse_failures": {
+              "ok": 252,
+              "missing": 4
+            },
+            "extraction_failure_rate": 0.015625,
+            "accuracy_on_extracted": 1.0
+          },
+          "v3": {
+            "accuracy": 0.97265625,
+            "balanced_accuracy": 0.97265625,
+            "cap_rate": 0.01171875,
+            "answer_parse_failures": {
+              "ok": 249,
+              "malformed": 1,
+              "missing": 6
+            },
+            "extraction_failure_rate": 0.02734375,
+            "accuracy_on_extracted": 1.0
+          },
+          "AND": {
+            "accuracy": 0.98828125,
+            "balanced_accuracy": 0.9933035714285714,
+            "cap_rate": 0.01171875,
+            "answer_parse_failures": {
+              "ok": 253,
+              "missing": 3
+            },
+            "extraction_failure_rate": 0.01171875,
+            "accuracy_on_extracted": 1.0
+          },
+          "OR": {
+            "accuracy": 0.98828125,
+            "balanced_accuracy": 0.9933035714285714,
+            "cap_rate": 0.01171875,
+            "answer_parse_failures": {
+              "ok": 253,
+              "missing": 3
+            },
+            "extraction_failure_rate": 0.01171875,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.90234375,
+            "balanced_accuracy": 0.90234375,
+            "cap_rate": 0.00390625,
+            "answer_parse_failures": {
+              "ok": 255,
+              "missing": 1
+            },
+            "extraction_failure_rate": 0.00390625,
+            "accuracy_on_extracted": 0.9058823529411765
+          },
+          "XOR": {
+            "accuracy": 0.95703125,
+            "balanced_accuracy": 0.95703125,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 252,
+              "ambiguous": 3,
+              "missing": 1
+            },
+            "extraction_failure_rate": 0.015625,
+            "accuracy_on_extracted": 0.9722222222222222
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9642857142857143,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 30,
+              "malformed": 2
+            },
+            "extraction_failure_rate": 0.0625,
+            "accuracy_on_extracted": 1.0
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "XOR": {
+            "accuracy": 0.96875,
+            "balanced_accuracy": 0.96875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.96875
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.9866071428571429,
+            "balanced_accuracy": 0.9866071428571428,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 448
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.9866071428571429
+          },
+          "8": {
+            "accuracy": 0.9397321428571429,
+            "balanced_accuracy": 0.9397321428571428,
+            "cap_rate": 0.03125,
+            "answer_parse_failures": {
+              "ok": 431,
+              "ambiguous": 3,
+              "missing": 14
+            },
+            "extraction_failure_rate": 0.03794642857142857,
+            "accuracy_on_extracted": 0.9767981438515081
+          },
+          "17": {
+            "accuracy": 0.9642857142857143,
+            "balanced_accuracy": 0.9642857142857142,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 442,
+              "missing": 6
+            },
+            "extraction_failure_rate": 0.013392857142857142,
+            "accuracy_on_extracted": 0.9773755656108597
+          },
+          "25": {
+            "accuracy": 0.984375,
+            "balanced_accuracy": 0.984375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 447,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.002232142857142857,
+            "accuracy_on_extracted": 0.9865771812080537
+          }
+        },
+        "exact_triple_accuracy": 0.96875,
+        "shared_macro_accuracy": 0.9887152777777778,
+        "behavioral_failures": [
+          "explicit.AND.extraction_failure_rate"
+        ],
+        "parse_success_varies_by_template": 0.046875,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 1744,
+            "answer_and_values_observed": 1739,
+            "value_extraction_status": {
+              "ok": 1744,
+              "malformed": 30,
+              "missing": 18
+            },
+            "computation_error_given_values": 0.0028669724770642203,
+            "composition_error_given_values_and_answer": 0.01667625071880391,
+            "composition_error_given_correct_values_and_answer": 0.016147635524798153
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 115,
+            "answer_and_values_observed": 115,
+            "value_extraction_status": {
+              "ok": 115,
+              "malformed": 13
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.008695652173913044,
+            "composition_error_given_correct_values_and_answer": 0.008695652173913044
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 995,
+            "answer_and_values_observed": 990,
+            "value_extraction_status": {
+              "ok": 995,
+              "malformed": 23,
+              "missing": 6
+            },
+            "computation_error_given_values": 0.004020100502512563,
+            "composition_error_given_values_and_answer": 0.028282828282828285,
+            "composition_error_given_correct_values_and_answer": 0.02738336713995943
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 250,
+              "answer_and_values_observed": 250,
+              "value_extraction_status": {
+                "ok": 250,
+                "malformed": 4,
+                "missing": 2
+              },
+              "computation_error_given_values": 0.004,
+              "composition_error_given_values_and_answer": 0.004,
+              "composition_error_given_correct_values_and_answer": 0.004016064257028112
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 250,
+              "answer_and_values_observed": 250,
+              "value_extraction_status": {
+                "ok": 250,
+                "malformed": 2,
+                "missing": 4
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 249,
+              "answer_and_values_observed": 249,
+              "value_extraction_status": {
+                "ok": 249,
+                "malformed": 1,
+                "missing": 6
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 241,
+              "answer_and_values_observed": 241,
+              "value_extraction_status": {
+                "ok": 241,
+                "malformed": 12,
+                "missing": 3
+              },
+              "computation_error_given_values": 0.004149377593360996,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 247,
+              "answer_and_values_observed": 246,
+              "value_extraction_status": {
+                "ok": 247,
+                "malformed": 7,
+                "missing": 2
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 252,
+              "answer_and_values_observed": 251,
+              "value_extraction_status": {
+                "ok": 252,
+                "malformed": 4
+              },
+              "computation_error_given_values": 0.003968253968253968,
+              "composition_error_given_values_and_answer": 0.09163346613545817,
+              "composition_error_given_correct_values_and_answer": 0.088
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 255,
+              "answer_and_values_observed": 252,
+              "value_extraction_status": {
+                "ok": 255,
+                "missing": 1
+              },
+              "computation_error_given_values": 0.00784313725490196,
+              "composition_error_given_values_and_answer": 0.01984126984126984,
+              "composition_error_given_correct_values_and_answer": 0.02
+            }
+          }
+        }
+      }
+    }
+  },
+  "qualification": {
+    "phi-long": {
+      "budget": 512,
+      "strict": {
+        "graph": {
+          "accuracy": 0.8387276785714286,
+          "balanced_accuracy": 0.8387276785714286,
+          "cap_rate": 0.0,
+          "answer_parse_failures": {
+            "ok": 1763,
+            "malformed": 25,
+            "ambiguous": 4
+          },
+          "extraction_failure_rate": 0.016183035714285716,
+          "accuracy_on_extracted": 0.8525241066364152
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.98046875,
+            "balanced_accuracy": 0.98046875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.98046875
+          },
+          "v3": {
+            "accuracy": 0.99609375,
+            "balanced_accuracy": 0.99609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.99609375
+          },
+          "AND": {
+            "accuracy": 0.90625,
+            "balanced_accuracy": 0.9464285714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.90625
+          },
+          "OR": {
+            "accuracy": 0.984375,
+            "balanced_accuracy": 0.9910714285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 252,
+              "ambiguous": 4
+            },
+            "extraction_failure_rate": 0.015625,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.59765625,
+            "balanced_accuracy": 0.59765625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 249,
+              "malformed": 7
+            },
+            "extraction_failure_rate": 0.02734375,
+            "accuracy_on_extracted": 0.6144578313253012
+          },
+          "XOR": {
+            "accuracy": 0.40625,
+            "balanced_accuracy": 0.40625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 238,
+              "malformed": 18
+            },
+            "extraction_failure_rate": 0.0703125,
+            "accuracy_on_extracted": 0.4369747899159664
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.96875,
+            "balanced_accuracy": 0.9821428571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.96875
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.6875,
+            "balanced_accuracy": 0.6875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 31,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.03125,
+            "accuracy_on_extracted": 0.7096774193548387
+          },
+          "XOR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.8459821428571429,
+            "balanced_accuracy": 0.8459821428571429,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 439,
+              "malformed": 9
+            },
+            "extraction_failure_rate": 0.020089285714285716,
+            "accuracy_on_extracted": 0.8633257403189066
+          },
+          "8": {
+            "accuracy": 0.8325892857142857,
+            "balanced_accuracy": 0.8325892857142858,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 429,
+              "malformed": 15,
+              "ambiguous": 4
+            },
+            "extraction_failure_rate": 0.04241071428571429,
+            "accuracy_on_extracted": 0.8694638694638694
+          },
+          "17": {
+            "accuracy": 0.8504464285714286,
+            "balanced_accuracy": 0.8504464285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 447,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.002232142857142857,
+            "accuracy_on_extracted": 0.8523489932885906
+          },
+          "25": {
+            "accuracy": 0.8258928571428571,
+            "balanced_accuracy": 0.8258928571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 448
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.8258928571428571
+          }
+        },
+        "exact_triple_accuracy": 0.9765625,
+        "shared_macro_accuracy": 0.9934895833333334,
+        "behavioral_failures": [
+          "graph.majority.balanced_accuracy",
+          "graph.XOR.balanced_accuracy",
+          "graph.XOR.extraction_failure_rate",
+          "explicit.majority.balanced_accuracy"
+        ],
+        "parse_success_varies_by_template": 0.05357142857142857,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 890,
+            "answer_and_values_observed": 889,
+            "value_extraction_status": {
+              "ok": 890,
+              "malformed": 878,
+              "ambiguous": 24
+            },
+            "computation_error_given_values": 0.0011235955056179776,
+            "composition_error_given_values_and_answer": 0.0719910011248594,
+            "composition_error_given_correct_values_and_answer": 0.07207207207207207
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 114,
+            "answer_and_values_observed": 114,
+            "value_extraction_status": {
+              "ok": 114,
+              "malformed": 12,
+              "ambiguous": 2
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.07894736842105263,
+            "composition_error_given_correct_values_and_answer": 0.07894736842105263
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 457,
+            "answer_and_values_observed": 456,
+            "value_extraction_status": {
+              "ok": 457,
+              "malformed": 549,
+              "ambiguous": 18
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.13157894736842105,
+            "composition_error_given_correct_values_and_answer": 0.13157894736842105
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 146,
+              "answer_and_values_observed": 146,
+              "value_extraction_status": {
+                "ok": 146,
+                "malformed": 109,
+                "ambiguous": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 148,
+              "answer_and_values_observed": 148,
+              "value_extraction_status": {
+                "ok": 148,
+                "malformed": 104,
+                "ambiguous": 4
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.02702702702702703,
+              "composition_error_given_correct_values_and_answer": 0.02702702702702703
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 139,
+              "answer_and_values_observed": 139,
+              "value_extraction_status": {
+                "ok": 139,
+                "malformed": 116,
+                "ambiguous": 1
+              },
+              "computation_error_given_values": 0.007194244604316547,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 255,
+              "answer_and_values_observed": 255,
+              "value_extraction_status": {
+                "ok": 255,
+                "malformed": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.09019607843137255,
+              "composition_error_given_correct_values_and_answer": 0.09019607843137255
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 108,
+              "answer_and_values_observed": 108,
+              "value_extraction_status": {
+                "ok": 108,
+                "malformed": 148
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 75,
+              "answer_and_values_observed": 74,
+              "value_extraction_status": {
+                "ok": 75,
+                "malformed": 164,
+                "ambiguous": 17
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.3783783783783784,
+              "composition_error_given_correct_values_and_answer": 0.3783783783783784
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 19,
+              "answer_and_values_observed": 19,
+              "value_extraction_status": {
+                "malformed": 236,
+                "ok": 19,
+                "ambiguous": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.47368421052631576,
+              "composition_error_given_correct_values_and_answer": 0.47368421052631576
+            }
+          }
+        }
+      },
+      "selected_parser": {
+        "graph": {
+          "accuracy": 0.8409598214285714,
+          "balanced_accuracy": 0.8409598214285714,
+          "cap_rate": 0.0,
+          "answer_parse_failures": {
+            "ok": 1767,
+            "missing": 11,
+            "malformed": 14
+          },
+          "extraction_failure_rate": 0.013950892857142858,
+          "accuracy_on_extracted": 0.8528579513299378
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.98046875,
+            "balanced_accuracy": 0.98046875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.98046875
+          },
+          "v3": {
+            "accuracy": 0.99609375,
+            "balanced_accuracy": 0.99609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.99609375
+          },
+          "AND": {
+            "accuracy": 0.90625,
+            "balanced_accuracy": 0.9464285714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.90625
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.59765625,
+            "balanced_accuracy": 0.59765625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 249,
+              "malformed": 7
+            },
+            "extraction_failure_rate": 0.02734375,
+            "accuracy_on_extracted": 0.6144578313253012
+          },
+          "XOR": {
+            "accuracy": 0.40625,
+            "balanced_accuracy": 0.40625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 238,
+              "missing": 11,
+              "malformed": 7
+            },
+            "extraction_failure_rate": 0.0703125,
+            "accuracy_on_extracted": 0.4369747899159664
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.96875,
+            "balanced_accuracy": 0.9821428571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.96875
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.6875,
+            "balanced_accuracy": 0.6875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 31,
+              "missing": 1
+            },
+            "extraction_failure_rate": 0.03125,
+            "accuracy_on_extracted": 0.7096774193548387
+          },
+          "XOR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.8459821428571429,
+            "balanced_accuracy": 0.8459821428571429,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 439,
+              "malformed": 9
+            },
+            "extraction_failure_rate": 0.020089285714285716,
+            "accuracy_on_extracted": 0.8633257403189066
+          },
+          "8": {
+            "accuracy": 0.8415178571428571,
+            "balanced_accuracy": 0.8415178571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 433,
+              "missing": 11,
+              "malformed": 4
+            },
+            "extraction_failure_rate": 0.033482142857142856,
+            "accuracy_on_extracted": 0.8706697459584296
+          },
+          "17": {
+            "accuracy": 0.8504464285714286,
+            "balanced_accuracy": 0.8504464285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 447,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.002232142857142857,
+            "accuracy_on_extracted": 0.8523489932885906
+          },
+          "25": {
+            "accuracy": 0.8258928571428571,
+            "balanced_accuracy": 0.8258928571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 448
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.8258928571428571
+          }
+        },
+        "exact_triple_accuracy": 0.9765625,
+        "shared_macro_accuracy": 0.9934895833333334,
+        "behavioral_failures": [
+          "graph.majority.balanced_accuracy",
+          "graph.XOR.balanced_accuracy",
+          "graph.XOR.extraction_failure_rate",
+          "explicit.majority.balanced_accuracy"
+        ],
+        "parse_success_varies_by_template": 0.044642857142857144,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 1745,
+            "answer_and_values_observed": 1730,
+            "value_extraction_status": {
+              "ok": 1745,
+              "missing": 47
+            },
+            "computation_error_given_values": 0.0005730659025787965,
+            "composition_error_given_values_and_answer": 0.14277456647398845,
+            "composition_error_given_correct_values_and_answer": 0.14285714285714285
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 116,
+            "answer_and_values_observed": 115,
+            "value_extraction_status": {
+              "ok": 116,
+              "malformed": 6,
+              "missing": 6
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.0782608695652174,
+            "composition_error_given_correct_values_and_answer": 0.0782608695652174
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 984,
+            "answer_and_values_observed": 969,
+            "value_extraction_status": {
+              "ok": 984,
+              "missing": 40
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.24974200206398348,
+            "composition_error_given_correct_values_and_answer": 0.24974200206398348
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 256,
+              "answer_and_values_observed": 256,
+              "value_extraction_status": {
+                "ok": 256
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 255,
+              "answer_and_values_observed": 255,
+              "value_extraction_status": {
+                "ok": 255,
+                "missing": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0196078431372549,
+              "composition_error_given_correct_values_and_answer": 0.0196078431372549
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 250,
+              "answer_and_values_observed": 250,
+              "value_extraction_status": {
+                "ok": 250,
+                "missing": 6
+              },
+              "computation_error_given_values": 0.004,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 256,
+              "answer_and_values_observed": 256,
+              "value_extraction_status": {
+                "ok": 256
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.09375,
+              "composition_error_given_correct_values_and_answer": 0.09375
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 248,
+              "answer_and_values_observed": 248,
+              "value_extraction_status": {
+                "ok": 248,
+                "missing": 8
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 248,
+              "answer_and_values_observed": 241,
+              "value_extraction_status": {
+                "ok": 248,
+                "missing": 8
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.38589211618257263,
+              "composition_error_given_correct_values_and_answer": 0.38589211618257263
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 232,
+              "answer_and_values_observed": 224,
+              "value_extraction_status": {
+                "ok": 232,
+                "missing": 24
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.5580357142857143,
+              "composition_error_given_correct_values_and_answer": 0.5580357142857143
+            }
+          }
+        }
+      },
+      "sampled_trajectory_pass": true,
+      "passes_sampled_gates": false
+    },
+    "qwen-7b-numeric": {
+      "budget": 512,
+      "strict": {
+        "graph": {
+          "accuracy": 0.3677455357142857,
+          "balanced_accuracy": 0.3677455357142857,
+          "cap_rate": 0.0,
+          "answer_parse_failures": {
+            "ambiguous": 877,
+            "malformed": 198,
+            "ok": 669,
+            "missing": 48
+          },
+          "extraction_failure_rate": 0.6266741071428571,
+          "accuracy_on_extracted": 0.9850523168908819
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 0.16015625,
+            "balanced_accuracy": 0.16015625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 213,
+              "malformed": 2,
+              "ok": 41
+            },
+            "extraction_failure_rate": 0.83984375,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.3203125,
+            "balanced_accuracy": 0.3203125,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 161,
+              "ok": 82,
+              "malformed": 8,
+              "missing": 5
+            },
+            "extraction_failure_rate": 0.6796875,
+            "accuracy_on_extracted": 1.0
+          },
+          "v3": {
+            "accuracy": 0.2265625,
+            "balanced_accuracy": 0.2265625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 175,
+              "missing": 16,
+              "ok": 58,
+              "malformed": 7
+            },
+            "extraction_failure_rate": 0.7734375,
+            "accuracy_on_extracted": 1.0
+          },
+          "AND": {
+            "accuracy": 0.69921875,
+            "balanced_accuracy": 0.7611607142857143,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "malformed": 13,
+              "ambiguous": 64,
+              "ok": 179
+            },
+            "extraction_failure_rate": 0.30078125,
+            "accuracy_on_extracted": 1.0
+          },
+          "OR": {
+            "accuracy": 0.4140625,
+            "balanced_accuracy": 0.4642857142857143,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "malformed": 25,
+              "ambiguous": 123,
+              "ok": 106,
+              "missing": 2
+            },
+            "extraction_failure_rate": 0.5859375,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.4375,
+            "balanced_accuracy": 0.4375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "malformed": 47,
+              "ambiguous": 86,
+              "ok": 122,
+              "missing": 1
+            },
+            "extraction_failure_rate": 0.5234375,
+            "accuracy_on_extracted": 0.9180327868852459
+          },
+          "XOR": {
+            "accuracy": 0.31640625,
+            "balanced_accuracy": 0.31640625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "malformed": 96,
+              "ok": 81,
+              "missing": 24,
+              "ambiguous": 55
+            },
+            "extraction_failure_rate": 0.68359375,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9642857142857143,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 31,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.03125,
+            "accuracy_on_extracted": 0.967741935483871
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "XOR": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 30,
+              "ambiguous": 2
+            },
+            "extraction_failure_rate": 0.0625,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.20089285714285715,
+            "balanced_accuracy": 0.20089285714285715,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 264,
+              "malformed": 81,
+              "missing": 11,
+              "ok": 92
+            },
+            "extraction_failure_rate": 0.7946428571428571,
+            "accuracy_on_extracted": 0.9782608695652174
+          },
+          "8": {
+            "accuracy": 0.421875,
+            "balanced_accuracy": 0.421875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 218,
+              "malformed": 35,
+              "missing": 3,
+              "ok": 192
+            },
+            "extraction_failure_rate": 0.5714285714285714,
+            "accuracy_on_extracted": 0.984375
+          },
+          "17": {
+            "accuracy": 0.30357142857142855,
+            "balanced_accuracy": 0.3035714285714286,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 267,
+              "malformed": 37,
+              "ok": 140,
+              "missing": 4
+            },
+            "extraction_failure_rate": 0.6875,
+            "accuracy_on_extracted": 0.9714285714285714
+          },
+          "25": {
+            "accuracy": 0.5446428571428571,
+            "balanced_accuracy": 0.5446428571428571,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ambiguous": 128,
+              "ok": 245,
+              "missing": 30,
+              "malformed": 45
+            },
+            "extraction_failure_rate": 0.453125,
+            "accuracy_on_extracted": 0.9959183673469387
+          }
+        },
+        "exact_triple_accuracy": 0.0859375,
+        "shared_macro_accuracy": 0.22786458333333334,
+        "behavioral_failures": [
+          "graph.accuracy",
+          "graph.extraction_failure_rate",
+          "graph.v1.accuracy",
+          "graph.v1.extraction_failure_rate",
+          "graph.v2.accuracy",
+          "graph.v2.extraction_failure_rate",
+          "graph.v3.accuracy",
+          "graph.v3.extraction_failure_rate",
+          "graph.AND.extraction_failure_rate",
+          "graph.OR.balanced_accuracy",
+          "graph.OR.extraction_failure_rate",
+          "graph.majority.balanced_accuracy",
+          "graph.majority.extraction_failure_rate",
+          "graph.XOR.balanced_accuracy",
+          "graph.XOR.extraction_failure_rate",
+          "explicit.XOR.extraction_failure_rate",
+          "graph.exact_triple_accuracy",
+          "graph.shared_macro",
+          "template.0.extraction_failure_rate",
+          "template.8.extraction_failure_rate",
+          "template.17.extraction_failure_rate",
+          "template.25.extraction_failure_rate"
+        ],
+        "parse_success_varies_by_template": 0.7232142857142857,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 1431,
+            "answer_and_values_observed": 662,
+            "value_extraction_status": {
+              "ok": 1431,
+              "ambiguous": 102,
+              "missing": 138,
+              "malformed": 121
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.015105740181268883,
+            "composition_error_given_correct_values_and_answer": 0.015105740181268883
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 103,
+            "answer_and_values_observed": 103,
+            "value_extraction_status": {
+              "ok": 103,
+              "ambiguous": 9,
+              "malformed": 16
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.0,
+            "composition_error_given_correct_values_and_answer": 0.0
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 764,
+            "answer_and_values_observed": 485,
+            "value_extraction_status": {
+              "missing": 117,
+              "ok": 764,
+              "ambiguous": 44,
+              "malformed": 99
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.020618556701030927,
+            "composition_error_given_correct_values_and_answer": 0.020618556701030927
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 210,
+              "answer_and_values_observed": 38,
+              "value_extraction_status": {
+                "ok": 210,
+                "ambiguous": 40,
+                "malformed": 6
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 230,
+              "answer_and_values_observed": 82,
+              "value_extraction_status": {
+                "ambiguous": 13,
+                "ok": 230,
+                "malformed": 8,
+                "missing": 5
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 227,
+              "answer_and_values_observed": 57,
+              "value_extraction_status": {
+                "ok": 227,
+                "missing": 16,
+                "ambiguous": 5,
+                "malformed": 8
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 225,
+              "answer_and_values_observed": 179,
+              "value_extraction_status": {
+                "missing": 3,
+                "ok": 225,
+                "ambiguous": 18,
+                "malformed": 10
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 216,
+              "answer_and_values_observed": 106,
+              "value_extraction_status": {
+                "missing": 12,
+                "ambiguous": 13,
+                "ok": 216,
+                "malformed": 15
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 196,
+              "answer_and_values_observed": 122,
+              "value_extraction_status": {
+                "missing": 12,
+                "ok": 196,
+                "ambiguous": 12,
+                "malformed": 36
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.08196721311475409,
+              "composition_error_given_correct_values_and_answer": 0.08196721311475409
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 127,
+              "answer_and_values_observed": 78,
+              "value_extraction_status": {
+                "missing": 90,
+                "ok": 127,
+                "malformed": 38,
+                "ambiguous": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            }
+          }
+        }
+      },
+      "selected_parser": {
+        "graph": {
+          "accuracy": 0.9771205357142857,
+          "balanced_accuracy": 0.9771205357142857,
+          "cap_rate": 0.0,
+          "answer_parse_failures": {
+            "ok": 1781,
+            "malformed": 5,
+            "ambiguous": 6
+          },
+          "extraction_failure_rate": 0.006138392857142857,
+          "accuracy_on_extracted": 0.9831555306007861
+        },
+        "by_query": {
+          "v1": {
+            "accuracy": 0.99609375,
+            "balanced_accuracy": 0.99609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 255,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.00390625,
+            "accuracy_on_extracted": 1.0
+          },
+          "v2": {
+            "accuracy": 0.99609375,
+            "balanced_accuracy": 0.99609375,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 255,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.00390625,
+            "accuracy_on_extracted": 1.0
+          },
+          "v3": {
+            "accuracy": 0.9921875,
+            "balanced_accuracy": 0.9921875,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 254,
+              "malformed": 2
+            },
+            "extraction_failure_rate": 0.0078125,
+            "accuracy_on_extracted": 1.0
+          },
+          "AND": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 0.9140625,
+            "balanced_accuracy": 0.9140625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 256
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 0.9140625
+          },
+          "XOR": {
+            "accuracy": 0.94140625,
+            "balanced_accuracy": 0.94140625,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 249,
+              "ambiguous": 6,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.02734375,
+            "accuracy_on_extracted": 0.9678714859437751
+          }
+        },
+        "explicit": {
+          "AND": {
+            "accuracy": 0.9375,
+            "balanced_accuracy": 0.9642857142857143,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 31,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.03125,
+            "accuracy_on_extracted": 0.967741935483871
+          },
+          "OR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "majority": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          },
+          "XOR": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 32
+            },
+            "extraction_failure_rate": 0.0,
+            "accuracy_on_extracted": 1.0
+          }
+        },
+        "by_template": {
+          "0": {
+            "accuracy": 0.9776785714285714,
+            "balanced_accuracy": 0.9776785714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 446,
+              "ambiguous": 2
+            },
+            "extraction_failure_rate": 0.004464285714285714,
+            "accuracy_on_extracted": 0.9820627802690582
+          },
+          "8": {
+            "accuracy": 0.9776785714285714,
+            "balanced_accuracy": 0.9776785714285714,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 446,
+              "ambiguous": 1,
+              "malformed": 1
+            },
+            "extraction_failure_rate": 0.004464285714285714,
+            "accuracy_on_extracted": 0.9820627802690582
+          },
+          "17": {
+            "accuracy": 0.9709821428571429,
+            "balanced_accuracy": 0.9709821428571428,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 445,
+              "ambiguous": 3
+            },
+            "extraction_failure_rate": 0.006696428571428571,
+            "accuracy_on_extracted": 0.9775280898876404
+          },
+          "25": {
+            "accuracy": 0.9821428571428571,
+            "balanced_accuracy": 0.9821428571428572,
+            "cap_rate": 0.0,
+            "answer_parse_failures": {
+              "ok": 444,
+              "malformed": 4
+            },
+            "extraction_failure_rate": 0.008928571428571428,
+            "accuracy_on_extracted": 0.990990990990991
+          }
+        },
+        "exact_triple_accuracy": 0.98828125,
+        "shared_macro_accuracy": 0.9930555555555555,
+        "behavioral_failures": [],
+        "parse_success_varies_by_template": 0.020089285714285716,
+        "decomposition": {
+          "graph": {
+            "responses": 1792,
+            "values_observed": 1761,
+            "answer_and_values_observed": 1754,
+            "value_extraction_status": {
+              "ok": 1761,
+              "malformed": 31
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.01596351197263398,
+            "composition_error_given_correct_values_and_answer": 0.01596351197263398
+          },
+          "explicit": {
+            "responses": 128,
+            "values_observed": 112,
+            "answer_and_values_observed": 112,
+            "value_extraction_status": {
+              "ok": 112,
+              "malformed": 16
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.0,
+            "composition_error_given_correct_values_and_answer": 0.0
+          },
+          "consumers": {
+            "responses": 1024,
+            "values_observed": 1011,
+            "answer_and_values_observed": 1004,
+            "value_extraction_status": {
+              "ok": 1011,
+              "malformed": 13
+            },
+            "computation_error_given_values": 0.0,
+            "composition_error_given_values_and_answer": 0.027888446215139442,
+            "composition_error_given_correct_values_and_answer": 0.027888446215139442
+          },
+          "by_query": {
+            "v1": {
+              "responses": 256,
+              "values_observed": 249,
+              "answer_and_values_observed": 249,
+              "value_extraction_status": {
+                "ok": 249,
+                "malformed": 7
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v2": {
+              "responses": 256,
+              "values_observed": 251,
+              "answer_and_values_observed": 251,
+              "value_extraction_status": {
+                "ok": 251,
+                "malformed": 5
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "v3": {
+              "responses": 256,
+              "values_observed": 250,
+              "answer_and_values_observed": 250,
+              "value_extraction_status": {
+                "ok": 250,
+                "malformed": 6
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "AND": {
+              "responses": 256,
+              "values_observed": 253,
+              "answer_and_values_observed": 253,
+              "value_extraction_status": {
+                "ok": 253,
+                "malformed": 3
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "OR": {
+              "responses": 256,
+              "values_observed": 255,
+              "answer_and_values_observed": 255,
+              "value_extraction_status": {
+                "ok": 255,
+                "malformed": 1
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.0,
+              "composition_error_given_correct_values_and_answer": 0.0
+            },
+            "majority": {
+              "responses": 256,
+              "values_observed": 250,
+              "answer_and_values_observed": 250,
+              "value_extraction_status": {
+                "ok": 250,
+                "malformed": 6
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.08,
+              "composition_error_given_correct_values_and_answer": 0.08
+            },
+            "XOR": {
+              "responses": 256,
+              "values_observed": 253,
+              "answer_and_values_observed": 246,
+              "value_extraction_status": {
+                "ok": 253,
+                "malformed": 3
+              },
+              "computation_error_given_values": 0.0,
+              "composition_error_given_values_and_answer": 0.032520325203252036,
+              "composition_error_given_correct_values_and_answer": 0.032520325203252036
+            }
+          }
+        }
+      },
+      "sampled_trajectory_pass": false,
+      "passes_sampled_gates": false
+    }
+  }
+}
